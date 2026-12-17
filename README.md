@@ -1,4 +1,4 @@
-# ecommerce-price-tracker
+# E-commerce Price Tracker
 
 A small Python scraping pipeline that collects data from books.toscrape.com (a practice site built for scraping). It scrapes 1,000 books, cleans the data, tracks price changes over time, and maps each book to its category.
 
@@ -38,3 +38,10 @@ Run the scripts from the same folder, in this order:
 - The first run of track.py saves a baseline; later runs add only changed prices.
 - Only public product data is collected. No personal data.
 - Built as a portfolio sample for lead-generation and data-scraping work.
+
+## Output files
+
+- books_fast.csv: raw scraped data (1,000 books)
+- books_clean.csv: cleaned data (numeric prices, integer ratings)
+- history.csv: price changes per run
+- categories.csv: book to category mapping
