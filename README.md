@@ -1,4 +1,4 @@
-# Books Scraper Portfolio
+# ecommerce-price-tracker
 
 A small Python scraping pipeline that collects data from books.toscrape.com (a practice site built for scraping). It scrapes 1,000 books, cleans the data, tracks price changes over time, and maps each book to its category.
 
